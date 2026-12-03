@@ -1544,7 +1544,7 @@ def sklearn_logistic_regressor_config() -> sklearn_model.SklearnModel:
   """Makes a basic fiddle config for Logistic Regression model."""
   return sklearn_model.SklearnModel(
       linear_model.LogisticRegression(
-          penalty="l2",
+          l1_ratio=0.0,
           solver="lbfgs",
           C=1.0,
       ),
